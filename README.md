@@ -78,3 +78,10 @@ Through this project, I gained practical experience in:
 **Application Type:** Desktop GUI Application
 
 **Project Domain:** Automobile Service Management
+
+**Team Members:** 
+-Rithika Pal
+-Anchal Yadav
+-Shourya Choubey
+-Janvi Vatari 
+-Suhan Gaikwad
