@@ -80,8 +80,8 @@ Through this project, I gained practical experience in:
 **Project Domain:** Automobile Service Management
 
 **Team Members:** 
--Rithika Pal
--Anchal Yadav
--Shourya Choubey
--Janvi Vatari 
--Suhan Gaikwad
+-Rithika Pal.
+-Anchal Yadav.
+-Shourya Choubey.
+-Janvi Vatari.
+-Suhan Gaikwad.
