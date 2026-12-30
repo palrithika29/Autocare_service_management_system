@@ -49,8 +49,9 @@ The dataset is included in this repository.
 AutoCare-Service-Centre-Management-System/
 │
 ├── AUTOCARE_MIS.ipynb
-├── autocare_garage_dataset.xlsx
-└── README.md
+├──  README.md
+└──autocare_garage_dataset.xlsx
+
 ```
 
 *Note: The Bills folder is generated locally by the application to store generated customer bills and is not included in this repository.*
